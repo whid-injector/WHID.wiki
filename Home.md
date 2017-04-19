@@ -1,0 +1,38 @@
+# **What is WHID?**
+
+It stands for WiFi HID Injector. 
+It is a WiFi remotely-controlled {Keyboard, Mouse} Emulator.
+Practically is a USB Rubberducky or BadUSB device on Steroids!
+
+# **Technical Specs**
+
+coming soon...
+
+# **How To Configure it?**
+
+coming soon...
+
+# **Third Party Softwares**
+## USaBuse
+## Wifi Ducky
+## WiDucky
+
+coming soon...
+
+# **How to Revive a Bricked WHID device**
+
+Incorporating all of the USB tasks on a single chip is an awesome feature that makes the WHID and boards like it truly unique. But it also places more stress on a single chip, and if anything goes wrong with that chip, the board becomes nearly unusable. It’s not uncommon for WHID’s to become “bricked” and unprogrammable. 
+But, in most cases, the bricking is reversible!
+
+The most common source of WHID “bricking” is uploading code to it with an incorrectly set board.
+
+To revive the WHID, you’ll need to find a way to upload a sketch to it with the board option correctly set. We can do this with a little help from the bootloader.
+
+First, you’ll need to set the serial port to the bootloader. But that port is only visible when the board is in bootloader mode, so pull the reset line low twice quickly to invoke the bootloader reset feature discussed above. You can quickly press the **reset button**** twice. While the Cactus Micro is in the bootloader change the ‘Tools > Serial Port’ menu to the bootloader COM port. Quick! You’ve only got eight seconds. On Windows, the bootloader’s COM port number is usually one number higher than the Cactus Micro’s regular port number.
+
+![](http://i.imgur.com/ucDIKb5.png)
+
+**The PCB has two pins for reset. Check the board and you will see.
+Those are the reset  button.
+
+
