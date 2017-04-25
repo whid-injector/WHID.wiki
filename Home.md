@@ -8,9 +8,21 @@ Practically is a USB Rubberducky or BadUSB device on Steroids!
 
 coming soon...
 
-# **How To Configure it?**
+# **How To Configure it? (OSX)**
+Checkout the Video https://youtu.be/3FOLTxtehf0
 
-coming soon...
+`git clone https://github.com/whid-injector/esptool`
+
+`cd esptool/`
+
+`sudo pip install pyserial`
+
+`sudo python ./setup.py install`
+
+`python esptool.py --port=/dev/cu.usbmodem1411 -b 115200 write_flash 0x00000 ../WHID/sketches/cactus_micro_rev2/ESP_Sketch/compiled.bin `
+
+# **How To Configure it? (WINDOWS)**
+Checkout the Video https://www.youtube.com/watch?v=MRGUSPW-Cr0
 
 # **Third Party Softwares**
 ## USaBuse
