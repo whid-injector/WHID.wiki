@@ -29,10 +29,6 @@ Checkout the Video https://www.youtube.com/watch?v=MRGUSPW-Cr0
 # **Third Party Softwares**
 ## USaBuse
 ## Wifi Ducky
-
-https://github.com/spacehuhn/wifi_ducky
-
-How to Install Wifi Ducky on WHID (OSX) https://youtu.be/AwICe2P6D0A
 ## WiDucky
 
 coming soon...
