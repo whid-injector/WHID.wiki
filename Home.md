@@ -8,6 +8,8 @@ Practically is a USB Rubberducky or BadUSB device on Steroids!
 
 coming soon...
 
+http://arduino.esp8266.com/stable/package_esp8266com_index.json
+
 # **How To Configure it? (OSX)**
 Checkout the Video https://youtu.be/3FOLTxtehf0
 
