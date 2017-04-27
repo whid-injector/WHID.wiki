@@ -8,12 +8,8 @@
 * List of modifier keys(GUI,ALT,CTRL,ETC) at https://www.arduino.cc/en/Reference/KeyboardModifiers<br>
 * ASCII table lookup at http://www.asciitable.com/<br>
 <br>
-To type out strings of text<br>
+<b>To type out strings of text</b><br>
 "Print:XYZ" Types out "XYZ"<br>
 <br>
-To type out strings of text followed by the ENTER Key<br>
+<b>To type out strings of text followed by the ENTER Key</b><br>
 "PrintLine:XYZ" Types out "XYZ" then presses enter<br>
-<br>
-To make a delay<br>
-"Delay"<br>
---"Delay" would wait for X seconds(length of delay set in esp8266 sketch default=2000ms) before proceeding to next line in the payload<br>
