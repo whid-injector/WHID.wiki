@@ -12,6 +12,9 @@ First of all you need to install the ESP8266 Libraries.
 - Go Tools > Board: > Board Manager
 - Type ESP8266 and Install the 2.3.0 version.
 
+# **How To Configure WHID software (WINDOWS)**
+**[VIDEO]** https://youtu.be/MRGUSPW-Cr0
+
 # **How To Configure WHID software (OSX)**
 **[VIDEO]** https://youtu.be/3FOLTxtehf0
 
@@ -25,9 +28,6 @@ First of all you need to install the ESP8266 Libraries.
 
 `python esptool.py --port=/dev/cu.usbmodem1411 -b 115200 write_flash 0x00000 ../WHID/sketches/cactus_micro_rev2/ESP_Sketch/compiled.bin `
 
-# **How To Configure WHID software (WINDOWS)**
-**[VIDEO]** https://youtu.be/MRGUSPW-Cr0
-
 # **Third Party Softwares**
 ## USaBuse
 https://github.com/sensepost/USaBUSe
@@ -37,6 +37,9 @@ coming soon...
 ## Wifi Ducky
 
 https://github.com/spacehuhn/wifi_ducky
+
+[IMPORTANT]: If you wanna move From WHID software to WifiDucky (and viceversa), you HAVE to erase the ESP's Flash:
+**python esptool.py -p WHID-PORT erase_flash**
 
 For the Wifi Ducky you also need to install the following Libraries
 - ESPAsyncWebServer - https://github.com/me-no-dev/ESPAsyncTCP/archive/master.zip
@@ -66,4 +69,10 @@ First, you’ll need to set the serial port to the bootloader. But that port is 
 
 **The PCB has two pins for reset. Check the board and you will see.
 Those are the reset  button.
+
+# **General Resources**
+
+- https://learn.adafruit.com/building-and-running-micropython-on-the-esp8266/flash-firmware
+
+
 
