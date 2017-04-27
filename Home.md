@@ -4,11 +4,16 @@ It stands for WiFi HID Injector.
 It is a WiFi remotely-controlled {Keyboard, Mouse} Emulator.
 Practically is a USB Rubberducky or BadUSB device on Steroids!
 
-# **Technical Specs**
+# **Main Requirements**
 
-coming soon...
+You need to install the following Librarys:
+- ESP8266 SDK http://arduino.esp8266.com/stable/package_esp8266com_index.json
 
-http://arduino.esp8266.com/stable/package_esp8266com_index.json
+How to install Libraries in Arduino:
+https://www.baldengineer.com/installing-arduino-library-from-github.html
+- ESPAsyncWebServer - https://github.com/me-no-dev/ESPAsyncTCP/archive/master.zip
+- ESPAsyncTCP - https://github.com/me-no-dev/ESPAsyncWebServer/archive/master.zip
+
 
 # **How To Configure WHID software (OSX)**
 Checkout the Video https://youtu.be/3FOLTxtehf0
