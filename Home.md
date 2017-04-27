@@ -2,21 +2,18 @@
 
 It stands for WiFi HID Injector. 
 It is a WiFi remotely-controlled {Keyboard, Mouse} Emulator.
-Practically is a USB Rubberducky or BadUSB device on Steroids!
+Practically is an USB Rubberducky or BadUSB device on Steroids!
 
 # **Main Requirements**
 
-You need to install the following Librarys:
-- ESP8266 SDK http://arduino.esp8266.com/stable/package_esp8266com_index.json
-
-How to install Libraries in Arduino:
-https://www.baldengineer.com/installing-arduino-library-from-github.html
-- ESPAsyncWebServer - https://github.com/me-no-dev/ESPAsyncTCP/archive/master.zip
-- ESPAsyncTCP - https://github.com/me-no-dev/ESPAsyncWebServer/archive/master.zip
-
+First of all you need to install the ESP8266 Libraries.
+- Go on File > Preferences > Additional Board Manager URLs
+- Paste there http://arduino.esp8266.com/stable/package_esp8266com_index.json and press OK
+- Go Tools > Board: > Board Manager
+- Type ESP8266 and Install the 2.3.0 version.
 
 # **How To Configure WHID software (OSX)**
-Checkout the Video https://youtu.be/3FOLTxtehf0
+**[VIDEO]** https://youtu.be/3FOLTxtehf0
 
 `git clone https://github.com/whid-injector/esptool`
 
@@ -29,13 +26,26 @@ Checkout the Video https://youtu.be/3FOLTxtehf0
 `python esptool.py --port=/dev/cu.usbmodem1411 -b 115200 write_flash 0x00000 ../WHID/sketches/cactus_micro_rev2/ESP_Sketch/compiled.bin `
 
 # **How To Configure WHID software (WINDOWS)**
-Checkout the Video https://youtu.be/MRGUSPW-Cr0
+**[VIDEO]** https://youtu.be/MRGUSPW-Cr0
 
 # **Third Party Softwares**
 ## USaBuse
+https://github.com/sensepost/USaBUSe
+
+coming soon...
+
 ## Wifi Ducky
 
-How to configure Wifi Ducky (WINDOWS) https://youtu.be/PGa_ByyQw8Q
+https://github.com/spacehuhn/wifi_ducky
+
+For the Wifi Ducky you also need to install the following Libraries
+- ESPAsyncWebServer - https://github.com/me-no-dev/ESPAsyncTCP/archive/master.zip
+- ESPAsyncTCP - https://github.com/me-no-dev/ESPAsyncWebServer/archive/master.zip
+
+How to install Libraries in Arduino:
+https://www.baldengineer.com/installing-arduino-library-from-github.html
+
+**[VIDEO] How to configure Wifi Ducky (WINDOWS)** https://youtu.be/PGa_ByyQw8Q
 
 ## WiDucky
 
@@ -56,5 +66,4 @@ First, you’ll need to set the serial port to the bootloader. But that port is 
 
 **The PCB has two pins for reset. Check the board and you will see.
 Those are the reset  button.
-
 
