@@ -24,7 +24,7 @@ Checkout the Video https://youtu.be/3FOLTxtehf0
 `python esptool.py --port=/dev/cu.usbmodem1411 -b 115200 write_flash 0x00000 ../WHID/sketches/cactus_micro_rev2/ESP_Sketch/compiled.bin `
 
 # **How To Configure WHID software (WINDOWS)**
-Checkout the Video https://www.youtube.com/MRGUSPW-Cr0
+Checkout the Video https://youtu.be/MRGUSPW-Cr0
 
 # **Third Party Softwares**
 ## USaBuse
