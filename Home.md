@@ -10,7 +10,7 @@ coming soon...
 
 http://arduino.esp8266.com/stable/package_esp8266com_index.json
 
-# **How To Configure it? (OSX)**
+# **How To Configure WHID software (OSX)**
 Checkout the Video https://youtu.be/3FOLTxtehf0
 
 `git clone https://github.com/whid-injector/esptool`
@@ -23,12 +23,15 @@ Checkout the Video https://youtu.be/3FOLTxtehf0
 
 `python esptool.py --port=/dev/cu.usbmodem1411 -b 115200 write_flash 0x00000 ../WHID/sketches/cactus_micro_rev2/ESP_Sketch/compiled.bin `
 
-# **How To Configure it? (WINDOWS)**
+# **How To Configure WHID software (WINDOWS)**
 Checkout the Video https://www.youtube.com/watch?v=MRGUSPW-Cr0
 
 # **Third Party Softwares**
 ## USaBuse
 ## Wifi Ducky
+
+How to configure Wifi Ducky (WINDOWS) https://youtu.be/PGa_ByyQw8Q
+
 ## WiDucky
 
 coming soon...
