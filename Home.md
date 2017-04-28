@@ -4,6 +4,8 @@ It stands for WiFi HID Injector.
 It is a WiFi remotely-controlled {Keyboard, Mouse} Emulator.
 Practically is an USB Rubberducky or BadUSB device on Steroids!
 
+**Video Introduction**  https://youtu.be/U-TtobZXJcw
+
 # **Main Requirements**
 
 - Arduino IDE
