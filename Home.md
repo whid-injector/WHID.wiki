@@ -6,6 +6,10 @@ Practically is an USB Rubberducky or BadUSB device on Steroids!
 
 # **Main Requirements**
 
+- Arduino IDE
+
+- esptool from https://github.com/whid-injector/esptool  Checkout https://learn.adafruit.com/building-and-running-micropython-on-the-esp8266/flash-firmware on how to install it!
+
 First of all you need to install the ESP8266 Libraries.
 - Go on File > Preferences > Additional Board Manager URLs
 - Paste there http://arduino.esp8266.com/stable/package_esp8266com_index.json and press OK
