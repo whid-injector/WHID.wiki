@@ -6,6 +6,8 @@ Practically is an USB Rubberducky or BadUSB device on Steroids!
 
 **Video Introduction**  https://youtu.be/U-TtobZXJcw
 
+**Blog Post** https://whid-injector.blogspot.lt/2017/04/whid-injector-how-to-bring-hid-attacks.html
+
 # **Main Requirements**
 
 - Arduino IDE
@@ -80,6 +82,5 @@ Those are the reset  button.
 # **General Resources**
 
 - https://learn.adafruit.com/building-and-running-micropython-on-the-esp8266/flash-firmware
-
 
 
