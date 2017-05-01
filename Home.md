@@ -47,8 +47,9 @@ coming soon...
 https://github.com/spacehuhn/wifi_ducky
 
     ###[IMPORTANT]###
-    If you wanna switch from WHID software to WifiDucky (or viceversa), you HAVE to erase the ESP's Flash:
-    **python esptool.py -p WHID-PORT erase_flash**
+    If you wanna switch from WHID software to WifiDucky (or viceversa), 
+    you HAVE to erase the ESP's Flash:
+    python esptool.py -p WHID-PORT erase_flash
 
 For the Wifi Ducky you also need to install the following Libraries
 - ESPAsyncWebServer - https://github.com/me-no-dev/ESPAsyncTCP/archive/master.zip
