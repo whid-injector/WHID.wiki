@@ -51,6 +51,14 @@ https://github.com/spacehuhn/wifi_ducky
     you HAVE to erase the ESP's Flash:
     python esptool.py -p WHID-PORT erase_flash
 
+
+    ###[IMPORTANT]###
+    It is recommended to reducey Wifi Ducky's Serial speed from:
+    #define BAUD_RATE 57200 to #define BAUD_RATE 9600
+    In https://github.com/spacehuhn/wifi_ducky/blob/master/arduino_wifi_duck/arduino_wifi_duck.ino
+    and https://github.com/spacehuhn/wifi_ducky/blob/master/esp8266_wifi_duck/esp8266_wifi_duck.ino
+
+
 For the Wifi Ducky you also need to install the following Libraries
 - ESPAsyncWebServer - https://github.com/me-no-dev/ESPAsyncTCP/archive/master.zip
 - ESPAsyncTCP - https://github.com/me-no-dev/ESPAsyncWebServer/archive/master.zip
