@@ -1,9 +1,18 @@
-**At the moment only the US layout is supported on WHID software.**
-**(Not sure about WiFi Ducky though).**
+# **Keyboard Layouts**
 
-However... some tricks exist:
+## How to Change Keyboard Layouts in WHID's Software and Wifi Ducky
+It is very simple, you just need to copy-paste one of the locales from https://github.com/whid-injector/WHID/tree/master/tools/keyboard_layouts and replace _asciimap of Keyboard.cpp
 
-**- Rubber Ducky against Non-English Environments**
+Just follow this video and it will be clear ;]
+
+https://youtu.be/DPYGKdBjZTw
+
+
+
+
+
+***
+**[Deprecated] Rubber Ducky against Non-English Environments**
 
 http://akasakatonight.com/elkentaro/2016/09/07/multilingual-rubberducky-and-ducky-script/
 
