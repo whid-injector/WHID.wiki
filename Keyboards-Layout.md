@@ -7,32 +7,40 @@ However... some tricks exist:
 
 http://akasakatonight.com/elkentaro/2016/09/07/multilingual-rubberducky-and-ducky-script/
 
-`REM Open an admin command prompt `
+It might work even without being Administrator...
 
-`GUI r`
+    GUI r
+    DELAY 500
+    STRING cmd
+    DELAY 500
+    ENTER
+    DELAY 1000
+    STRING powershell New-WinUserLanguageList en-US
+    DELAY 500
+    ENTER
+    STRING powershell Set-WinUserLanguageList -LanguageList en-US
+    DELAY 500
+    ENTER
+    ENTER
+    REM Place here your payload
 
-`DELAY 500`
+Here below the original one:
 
-`STRING powershell Start-Process cmd -Verb runAs`
-
-`ENTER`
-
-`DELAY 2000`
-
-`ALT y`
-
-`DELAY 1000`
-
-`STRING powershell New-WinUserLanguageList en-US`
-
-`ENTER`
-
-`DELAY 500`
-
-`STRING powershell Set-WinUserLanguageList -LanguageList en-US`
-
-`DELAY 500`
-
-`ENTER`
-
-`ENTER`
+    GUI r
+    DELAY 500
+    STRING powershell Start-process cmd -Verb runAs
+    DELAY 500
+    ENTER
+    DELAY 2000
+    ALT y
+    DELAY 1000
+    STRING powershell New-WinUserLanguageList en-US
+    DELAY 500
+    ENTER
+    STRING powershell Set-WinUserLanguageList -LanguageList en-US
+    DELAY 500
+    ENTER
+    ENTER
+    REM Place here your payload
+    DELAY 500
+    STRING calc
