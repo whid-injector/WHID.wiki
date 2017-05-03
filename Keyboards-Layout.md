@@ -8,7 +8,8 @@ Just follow this video and it will be clear ;]
 https://youtu.be/DPYGKdBjZTw
 
 
-
+For Windows users, it can also be automated (thanks @Bluearduino20):
+https://github.com/BlueArduino20/LocaleKeyboard.BAT
 
 
 ***
