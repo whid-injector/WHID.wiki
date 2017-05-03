@@ -55,7 +55,7 @@ https://github.com/spacehuhn/wifi_ducky
 
 
     ###[IMPORTANT]###
-    It is recommended to reducey Wifi Ducky's Serial speed from:
+    It is recommended to reduce Wifi Ducky's Serial speed from:
     #define BAUD_RATE 57200 to #define BAUD_RATE 9600
     In https://github.com/spacehuhn/wifi_ducky/blob/master/arduino_wifi_duck/arduino_wifi_duck.ino
     and https://github.com/spacehuhn/wifi_ducky/blob/master/esp8266_wifi_duck/esp8266_wifi_duck.ino
