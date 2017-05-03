@@ -51,6 +51,8 @@ https://github.com/spacehuhn/wifi_ducky
     you HAVE to erase the ESP's Flash:
     python esptool.py -p WHID-PORT erase_flash
 
+    You need to do it AFTER uploading the ESP_Programmer.ino and BEFORE uploading the ESP_Sketch.ino (or esp8266_wifi_duck.ino).
+
 
     ###[IMPORTANT]###
     It is recommended to reducey Wifi Ducky's Serial speed from:
