@@ -8,6 +8,12 @@ Practically is an USB Rubberducky or BadUSB device on Steroids!
 
 **Blog Post** https://whid-injector.blogspot.lt/2017/04/whid-injector-how-to-bring-hid-attacks.html
 
+# **Where to Buy?** 
+
+http://www.ebay.com/itm/Cactus-WHID-WiFi-HID-InjectorAn-USB-Rubberducky-On-Steroids-for-hackers-pentests-/252927790606
+
+https://www.aliexpress.com/item/Cactus-Micro-compatible-board-plus-WIFI-chip-esp8266-for-atmega32u4/32318391529.html
+
 # **Main Requirements**
 
 - Arduino IDE
