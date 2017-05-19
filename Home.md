@@ -95,6 +95,10 @@ First, you’ll need to set the serial port to the bootloader. But that port is 
 
 ![](http://i.imgur.com/pAclUTM.jpg)
 
+**For Cactus Micro Rev2:**
+
+http://wiki.aprbrother.com/wiki/Cactus_Micro_Rev2_Troubleshooting_and_FAQ#How_to_Revive_a_.E2.80.9CBricked.E2.80.9D_Cactus_Micro
+
 
 # **General Resources**
 
