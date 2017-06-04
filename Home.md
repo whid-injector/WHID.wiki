@@ -80,7 +80,7 @@ https://www.baldengineer.com/installing-arduino-library-from-github.html
 
 coming soon...
 
-# **How to Revive a Bricked WHID device**
+# **Unbrick & Hard-Reset**
 
 Incorporating all of the USB tasks on a single chip is an awesome feature that makes the WHID and boards like it truly unique. But it also places more stress on a single chip, and if anything goes wrong with that chip, the board becomes nearly unusable. It’s not uncommon for WHID’s to become “bricked” and unprogrammable. 
 But, in most cases, the bricking is reversible!
@@ -99,9 +99,30 @@ First, you’ll need to set the serial port to the bootloader. But that port is 
 
 http://wiki.aprbrother.com/wiki/Cactus_Micro_Rev2_Troubleshooting_and_FAQ#How_to_Revive_a_.E2.80.9CBricked.E2.80.9D_Cactus_Micro
 
+# **Still Issues? Here some Tips...**
+
+Here some tips that might help:
+1) Reduce BAUDRATE from 57200bps to 9600bps in both Wifi Ducky sketches. (9600bps for the serial between atmega32u4 and ESP is more than enough).
+2) When you flash with ESPTool or Flasher.exe, use a bit lower baudrates (e.g. 115000 instead of 115200)
+3) Upload the ESP Programmer sketch and then erase its flash with:
+python esptool.py -p WHID-PORT erase_flash
+
+If above will not work... there is a 99,9% of probability the cause is your computer (i.e. USB controller, drivers, etc.) or something got fucked-up on the Arduino IDE!
+
+-  Try with another PC (if u can) or at least us a USB 2.0 port or a USB 2.0 HUB.
+-  Change Arduino IDE version (sometimes it get screwed-up)
+-  Completely uninstall and reinstall the existing version of Arduino IDE
+
+# **HOW TO OPEN A TICKET!**
+
+1) Which OS are you using?
+2) Which Arduino IDE Version?
+3) The ESPtool you are using is from https://github.com/whid-injector/esptool ?
+4) The USB port you are using is USB 3.0? (sometimes they may create issues with arduino boards. try a usb 2.0 or a usb hub)
+5) Did you try with an older version of Arduino IDE (i.e. 1.6.0)?
+6) Did you try to use an USB 2.0 port?
+7) Did you try with another laptop/PC?
 
 # **General Resources**
 
 - https://learn.adafruit.com/building-and-running-micropython-on-the-esp8266/flash-firmware
-
-
