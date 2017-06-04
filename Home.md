@@ -44,6 +44,7 @@ First of all you need to install the ESP8266 Libraries.
 
 # **Third Party Softwares**
 ## USaBuse
+Used for Airgapped Environments BYPASS!
 https://github.com/sensepost/USaBUSe
 
 coming soon...
