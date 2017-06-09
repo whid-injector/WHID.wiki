@@ -54,11 +54,13 @@ coming soon...
 https://github.com/spacehuhn/wifi_ducky
 
     ###[IMPORTANT]###
-    If you wanna switch from WHID software to WifiDucky (or viceversa), 
-    you HAVE to erase the ESP's Flash:
-    python esptool.py -p WHID-PORT erase_flash
+    If you wanna switch from WHID software to WifiDucky (or viceversa), you HAVE to:
+        1) Hard Reset WHID by using the magnet 
+           (as described in https://github.com/whid-injector/WHID/wiki#unbrick--hard-reset).
 
-    You need to do it AFTER uploading the ESP_Programmer.ino and BEFORE uploading the ESP_Sketch.ino (or esp8266_wifi_duck.ino).
+        2) Erase the ESP's Flash: python esptool.py -p WHID-PORT erase_flash
+           You need to do it AFTER uploading the ESP_Programmer.ino and BEFORE uploading the ESP_Sketch.ino 
+           (or esp8266_wifi_duck.ino).
 
 
     ###[IMPORTANT]###
@@ -88,9 +90,9 @@ But, in most cases, the bricking is reversible!
 
 The most common source of WHID “bricking” is uploading code to it with an incorrectly set board.
 
-To revive the WHID, you’ll need to find a way to upload a sketch to it with the board option correctly set. We can do this with a little help from the bootloader.
+To revive the WHID, you’ll need to find a way to upload a sketch (even a default one is ok) to it with the board option correctly set. We can do this with a little help from the bootloader.
 
-First, you’ll need to set the serial port to the bootloader. But that port is only visible when the board is in bootloader mode, so pull the reset line low twice quickly to invoke the bootloader reset feature discussed above. You can quickly press the **reset button**** twice. While the WHID is in the bootloader mode, change the ‘Tools > Serial Port’ menu to the bootloader COM port. Quick! You’ve only got eight seconds. [On Windows, the bootloader’s COM port number is usually one number higher than the Cactus Micro’s regular port number.]
+First, you’ll need to set the serial port to the bootloader. But that port is only visible when the board is in bootloader mode, so pull the reset line low twice quickly to invoke the bootloader reset feature discussed above. You can quickly press the **reset button**** twice. While the WHID is in the bootloader mode, change the ‘Tools > Serial Port’ menu to the bootloader COM port. Quick! You’ve only got eight seconds. [On Windows, the bootloader’s COM port number is usually one number higher than the Cactus WHID/Micro’s regular port number.]
 
 ****The reset button is a HALL sensor, that means you need to place a magnet close that side of the PCB, in order to simulate the "button pressure". And yes, it works also with WHID inside the USB case! So you don't need to extract the PCB from the plastic case everytime!** :smiley:
 
