@@ -112,7 +112,7 @@ python esptool.py -p WHID-PORT erase_flash
 
 If above will not work... there is a 99,9% of probability the cause is your computer (i.e. USB controller, drivers, etc.) or something got fucked-up on the Arduino IDE!
 
--  Try with another PC (if u can) or at least us a USB 2.0 port or a USB 2.0 HUB.
+-  Try with another PC (if u can) or at least use a USB 2.0 port or a USB 2.0 HUB.
 -  Change Arduino IDE version (sometimes it get screwed-up)
 -  Completely uninstall and reinstall the existing version of Arduino IDE
 
