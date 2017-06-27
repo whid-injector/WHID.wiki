@@ -28,6 +28,7 @@ First of all you need to install the ESP8266 Libraries.
 
 # **How To Configure WHID software (WINDOWS)**
 Please keep in mind that the following Video is for installing WHID Software into Cactus Micro (which has 512K/64K Flash). If you wanna install on Cactus WHID hardware, select 4M/3M option in Arduino's settings
+
 **[VIDEO]** https://youtu.be/MRGUSPW-Cr0
 
 # **How To Configure WHID software (OSX)**
