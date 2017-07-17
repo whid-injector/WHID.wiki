@@ -5,7 +5,7 @@ https://github.com/spacehuhn/wifi_ducky
     ###[IMPORTANT]###
     If you wanna switch from WHID software to WifiDucky (or viceversa), 
     you HAVE to erase the ESP's Flash:
-    python esptool.py -p WHID-PORT erase_flash
+    python esptool.py -p WHID-PORT erase_flash --flash_mode dio
 
 
     ###[IMPORTANT]###
