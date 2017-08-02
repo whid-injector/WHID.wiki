@@ -1,6 +1,6 @@
 ## Wifi Ducky
 
-https://github.com/spacehuhn/wifi_ducky
+Clone this repo https://github.com/whid-injector/wifi_ducky
 
     ###[IMPORTANT]###
     If you wanna switch from WHID software to WifiDucky (or viceversa), 
