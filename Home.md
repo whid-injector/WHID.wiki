@@ -42,7 +42,7 @@ Please keep in mind that the following Video is for installing WHID Software int
 
 `sudo python ./setup.py install`
 
-`python esptool.py --port=/dev/cu.usbmodem1411 -b 115200 write_flash 0x00000 ../WHID/sketches/cactus_micro_rev2/ESP_Sketch/compiled.bin `
+`python esptool.py --port=/dev/cu.usbmodem1411 -b 115000 write_flash 0x00000 ../WHID/sketches/cactus_micro_rev2/ESP_Sketch/compiled.bin `
 
 # **Third Party Softwares**
 ## USaBuse
