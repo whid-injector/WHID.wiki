@@ -60,7 +60,7 @@ https://github.com/spacehuhn/wifi_ducky
         1) Hard Reset WHID by using the magnet 
            (as described in https://github.com/whid-injector/WHID/wiki#unbrick--hard-reset).
 
-        2) Erase the ESP's Flash: python esptool.py -p WHID-PORT erase_flash --flash_mode dio
+        2) Erase the ESP's Flash: python esptool.py -p WHID-PORT erase_flash
            You need to do it AFTER uploading the ESP_Programmer.ino and BEFORE uploading the ESP_Sketch.ino 
            (or esp8266_wifi_duck.ino).
 
