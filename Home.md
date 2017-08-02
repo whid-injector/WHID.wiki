@@ -70,6 +70,7 @@ https://github.com/spacehuhn/wifi_ducky
     #define BAUD_RATE 57200 to #define BAUD_RATE 9600
     In https://github.com/spacehuhn/wifi_ducky/blob/master/arduino_wifi_duck/arduino_wifi_duck.ino
     and https://github.com/spacehuhn/wifi_ducky/blob/master/esp8266_wifi_duck/esp8266_wifi_duck.ino
+    ### This repo has been already patched and ready to be used! https://github.com/whid-injector/wifi_ducky ###
 
 
 For the Wifi Ducky you also need to install the following Libraries
