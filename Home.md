@@ -49,6 +49,10 @@ Please keep in mind that the following Video is for installing WHID Software int
 `python esptool.py --port=/dev/cu.usbmodem1411 -b 115000 write_flash 0x00000 ../WHID/sketches/cactus_micro_rev2/ESP_Sketch/compiled.bin `
 
 # **Third Party Softwares**
+## ESPloit V2
+Enhanced version of WHID GUI (pre-installed on Cactus WHID)
+https://github.com/exploitagency/ESPloitV2
+
 ## USaBuse
 Used for Airgapped Environments BYPASS!
 https://github.com/sensepost/USaBUSe
