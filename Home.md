@@ -107,6 +107,16 @@ First, you’ll need to set the serial port to the bootloader. But that port is 
 
 ****The reset button is a HALL sensor, that means you need to place a magnet close that side of the PCB, in order to simulate the "button pressure". And yes, it works also with WHID inside the USB case! So you don't need to extract the PCB from the plastic case everytime!** :smiley:
 
+1) open Arduino IDE and open ESP PRogrammer sketch
+
+2) Insert WHID
+
+3) Press Upload sketch
+
+4) Start the unbrick phase with a magnet by placing it close that side of the PCB where the hall sensor is located (do it two times). Close-away-close-away
+
+https://youtu.be/-ohGYx5zBko
+
 ![](http://i.imgur.com/pAclUTM.jpg)
 
 **For Cactus Micro Rev2:**
