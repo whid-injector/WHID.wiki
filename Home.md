@@ -90,11 +90,28 @@ https://www.baldengineer.com/installing-arduino-library-from-github.html
 
 **[VIDEO] How to configure Wifi Ducky (WINDOWS)** https://youtu.be/PGa_ByyQw8Q
 
-## WiDucky
+# **Software Unbrick & Reset to Default Configuration**
 
-coming soon...
+Plug the device into your computer.  
+Open the Arduino IDE.  
+Select Tools - Board - "LilyPad Arduino USB".  
+Select Tools - Port and the port the device is connected to.  
+Select Tools - "Serial Monitor".  
+Select "38400 baud".  
+Now type in "ResetDefaultConfig:". Without the quotes but be sure to include the colon symbol.  
+Click Send.  
+You should now receive the following reply "Resetting configuration files back to default settings."  
+Wait about 15 seconds or until the LED blinks and unplug and replug in the device.  
+The device has now been reset back to default settings.  
+Connect to the Access Point with the SSID "Exploit" with a password of "DotAgency".  
+Open a web browser pointed to "http://192.168.1.1"  
+The default administration username is "admin" and password "hacktheplanet".  
+  
+NOTE: Certain devices seem to have trouble connecting to a password protected ESP8266 access point. The symptoms of this involve repeatedly being prompted to enter the password and being unable to connect to the ESP8266 via WiFi. This can be solved by following the above instructions but instead issuing the command "ResetDefaultConfig:OpenNetwork" via serial. The device will be restored to the factory defaults(with the exception of now being an unsecured network). The device will reboot and you may now connect to it as an unsecured WiFi access point with an SSID of "Exploit". You should now be able to establish a connection.  
 
-# **Unbrick & Hard-Reset**
+Source: https://github.com/exploitagency/ESPloitV2/blob/master/README.md#resetting-to-default-configurationrecovering-device
+
+# **Hardware Unbrick & Hard-Reset**
 
 Incorporating all of the USB tasks on a single chip is an awesome feature that makes the WHID and boards like it truly unique. But it also places more stress on a single chip, and if anything goes wrong with that chip, the board becomes nearly unusable. It’s not uncommon for WHID’s to become “bricked” and unprogrammable. 
 But, in most cases, the bricking is reversible!
