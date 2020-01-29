@@ -15,6 +15,26 @@ https://www.youtube.com/watch?v=R4KqMYCCu4A
 https://www.youtube.com/watch?v=gxE7GKLcC2w
 
 
+## For the FRENCH Layout
+With the French keyboard layout we can't Type the letters ~#{[|`\^@]} with the WHID injector because the keyboard.cpp module is for qwerty, and qwerty only need SHIFT to access all other keys while French keyboard need SHIFT and also ALT RIGHT in order to type all keys.
+
+@Nazime just added a condition to activate the ALT RIGHT modifier for those ASCII letters ~#{[|`\^@]} 
+```cpp
+// Press ALT RIGHT for ~#{[|`\^@]} for french keyboard
+	    if (k == 126|| k == 35|| k == 123|| k == 91|| k == 124|| k == 96|| k == 92|| k == 94|| k == 64|| k == 93|| k == 125){
+            _keyReport.modifiers |= 0x40;  // 0x40 is the ALT RIGHT 
+      }
+```
+
+```cpp
+// Release ALT RIGHT for ~#{[|`\^@]} for french keyboard
+	    if (k == 126|| k == 35|| k == 123|| k == 91|| k == 124|| k == 96|| k == 92|| k == 94|| k == 64|| k == 93|| k == 125){
+            _keyReport.modifiers &= ~(0x40); // 0x40 is the ALT RIGHT 
+        }
+```
+In order to have the french keyboard working alright, you have to upload the sketch Arduino_32u4 with this keyboard.cpp file.
+
+Using this technique you can also modifies the keyboard.cpp in order to have all ASCII keys in other layout.
 ***
 **[Deprecated] Rubber Ducky against Non-English Environments**
 
