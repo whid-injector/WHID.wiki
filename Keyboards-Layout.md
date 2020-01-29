@@ -32,7 +32,8 @@ With the French keyboard layout we can't Type the letters ~#{[|`\^@]} with the W
             _keyReport.modifiers &= ~(0x40); // 0x40 is the ALT RIGHT 
         }
 ```
-In order to have the french keyboard working alright, you have to upload the sketch Arduino_32u4 with this keyboard.cpp file.
+In order to have the french keyboard working alright, you have to upload the sketch Arduino_32u4 with this keyboard.cpp file:
+https://github.com/whid-injector/WHID/blob/master/tools/keyboard_layouts/Keyboard_fr_FR.cpp
 
 Using this technique you can also modifies the keyboard.cpp in order to have all ASCII keys in other layout.
 ***
